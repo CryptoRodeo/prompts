@@ -1,0 +1,107 @@
+# Built-in writing prompts for the Prompts tool.
+# Format: ID|text, one prompt per line. Blank lines and lines starting with # are ignored.
+# IDs are fixed forever (hidden.txt refers to them): edit the wording, never renumber.
+# Style: in the spirit of Natalie Goldberg's Writing Down the Bones - short, plain, about your
+# own life and what is in front of you right now. Concrete things, the senses, ordinary days.
+# A few prompts borrow another point of view, but stay rooted in the real. Plain ASCII only;
+# no | in text.
+b001|Tell me about the kitchen table you grew up at.
+b002|What is in front of you right now? Write it down plainly.
+b003|Write about a pair of shoes you wore out. Where did they take you?
+b004|Describe the light in the room you are in.
+b005|Tell me about a meal you cooked for someone.
+b006|Walk your street in your mind. Write what you see.
+b007|What did a grandparent's house smell like?
+b008|Write about the last time you got caught in the rain.
+b009|Write about your first cup of coffee or tea today.
+b010|Write about a town you passed through only once.
+b011|Look at your hands. Write what you see.
+b012|Write about a summer job.
+b013|Begin with "I remember" and keep going.
+b014|Tell me about a dog or cat you knew.
+b015|Write about bread.
+b016|Describe your walk to school.
+b017|Write about the color green.
+b018|Tell me about a teacher you remember.
+b019|What do you do on Sunday mornings?
+b020|Describe your street through the eyes of the oldest tree on it.
+b021|Write about a coat you loved.
+b022|Write about the coldest you have ever been.
+b023|Describe your bed.
+b024|List ten things in a kitchen drawer, then write about one.
+b025|Write about a song you know every word of.
+b026|Tell me about your first bicycle.
+b027|What does your town sound like at night?
+b028|Write about a river, lake or creek you know.
+b029|Describe a cousin or old friend as they were at ten.
+b030|Write a letter to whoever lived in your home before you.
+b031|Tell me about a holiday that went a little wrong.
+b032|Write about swimming.
+b033|Look out the nearest window for one minute. Then write.
+b034|Write about a hat, scarf or pair of gloves.
+b035|Tell me about a garden, yours or someone else's.
+b036|Write slowly about what you ate for lunch yesterday.
+b037|Write about a birthday.
+b038|Describe a market or grocery store you know well.
+b039|Tell me about a chore you had as a kid.
+b040|Tell the story of your morning as your coffee mug saw it.
+b041|Write about waiting for a bus or train.
+b042|What are you carrying in your pockets or bag today?
+b043|Write about snow.
+b044|Tell me about a neighbor you liked.
+b045|Describe the sounds of your home when it is quiet.
+b046|Write about a game you played outside.
+b047|Tell me about the first place you lived on your own.
+b048|Write about tomatoes.
+b049|Describe someone you love doing something ordinary.
+b050|Write about this week as if you will want to remember it.
+b051|Write about the last time you looked at the moon.
+b052|Tell me about a book you read more than once.
+b053|What did your family do on summer evenings?
+b054|Describe your favorite chair.
+b055|Write about a long drive.
+b056|Tell me about something you made with your hands.
+b057|Write about the smell of rain on warm pavement.
+b058|Describe a doorway you walked through every day.
+b059|What do you know about where your grandparents grew up?
+b060|Describe the oldest building in your town.
+b061|Wash one dish slowly. Then write about it.
+b062|Tell me about a time you laughed when you shouldn't have.
+b063|Look up. Describe the sky right now.
+b064|Write about a sweater someone made or gave you.
+b065|Tell me about a walk you take often.
+b066|Write about apples.
+b067|What was on the walls of your childhood bedroom?
+b068|Write about the main street of your hometown.
+b069|Tell me about a radio or record player you loved.
+b070|Write about a diner, cafe or lunch counter you know.
+b071|Write about falling asleep as a child.
+b072|Describe a friend's laugh.
+b073|Write about the beach.
+b074|Tell me about a bus or train ride you remember.
+b075|What did you want to be when you grew up?
+b076|Write about a pencil. Keep your hand moving.
+b077|Describe the oldest thing you own.
+b078|Write about Saturday mornings.
+b079|Tell me about something an older person taught you to do.
+b080|Pick someone you passed today and imagine their breakfast.
+b081|Write about wind.
+b082|Describe the smell of a place you have worked.
+b083|Tell me about a gift you still keep.
+b084|Write about a wedding you went to.
+b085|Describe the handwriting of someone in your family.
+b086|Write about the first warm day of spring.
+b087|Tell me about a store that is no longer there.
+b088|Write about salt.
+b089|What are you good at that nobody notices?
+b090|Describe a house you loved that was not your own.
+b091|Write about your last day in a place you moved away from.
+b092|Describe a photograph you remember but no longer have.
+b093|Tell me about the first ten minutes of your morning.
+b094|Write about a tree you know.
+b095|Write about a time you got lost and found your way.
+b096|Write about front steps, porches and stoops.
+b097|Write about a food you only eat when you travel.
+b098|Write down what you did today, in order.
+b099|Describe where you live now for someone reading in a hundred years.
+b100|Sit still for one minute. Then write what you noticed.
