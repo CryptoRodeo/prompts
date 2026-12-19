@@ -53,7 +53,7 @@ One-time setup, with both folders side by side:
 ```bash
 git clone https://github.com/lightphone/light-sdk
 cd light-sdk
-git checkout v0.4.6                 # match sdkVersion in gradle.properties
+git checkout v0.4.7                 # match sdkVersion in gradle.properties
 rm -rf tool && ln -s ../prompts/tool tool
 ```
 
