@@ -8,6 +8,12 @@ That's the whole idea: less time on the phone, more time writing.
 Inspired by Natalie Goldberg's *Writing Down the Bones*: short, concrete prompts
 and timed practice. Every prompt says "Write for 10 minutes. Keep your hand moving."
 
+<p>
+  <img src="docs/screenshots/home.png" alt="Home screen showing the prompt Write about apples." width="320">
+  <img src="docs/screenshots/all-prompts.png" alt="All prompts list with a search option" width="320">
+  <img src="docs/screenshots/prompt-detail.png" alt="A single prompt, Describe the light in the room you are in, with a Hide option" width="320">
+</p>
+
 ## What it does
 
 - **A prompt the moment you open it.** No menus to get through first.
